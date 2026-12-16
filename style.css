@@ -176,8 +176,8 @@ img { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card, .t-card, .portrait, .soc, .t-dot, .progress > div { transition: none; }
-  .card:hover, .t-item a:hover .t-card, .portrait.is-hot { transform: none; }
+  /* keep the hover effects, just make them quicker */
+  .card, .t-card, .portrait, .soc, .t-dot { transition-duration: .3s; }
 }
 
 /* Covers whose aspect ratio does not match the card: show them whole */
