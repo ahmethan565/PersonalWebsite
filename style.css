@@ -166,7 +166,7 @@ img { max-width: 100%; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
-  .timeline { display: flex; flex-direction: column; gap: 28px; padding-left: 28px; }
+  .timeline { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 28px; padding-left: 28px; } /* newest first */
   .timeline::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--ink); }
   .timeline-line, .t-stem { display: none; }
   .t-up, .t-down { margin: 0; }
