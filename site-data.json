@@ -4,7 +4,7 @@
     "firstName": "Ahmethan",
     "lastName": "Bakır",
     "subtitle": "Unity & Unreal Engine Programmer",
-    "description": "A game developer pursuing a B.Sc. in Digital Game Design at Bahcesehir University, with hands-on experience in multiplayer game development using Photon PUN. Proficient in C# and C++, focused on combat mechanics and puzzle systems.",
+    "description": "A game developer with a B.Sc. in Digital Game Design from Bahcesehir University and hands-on experience in multiplayer game development using Photon PUN. Proficient in C# and C++, focused on combat mechanics and puzzle systems.",
     "badgeText": "Motion Blur",
     "heroImg": "images/hero-custom.jpg",
     "stats": [
@@ -16,7 +16,7 @@
       {
         "id": "s2",
         "num": "2026",
-        "label": "Graduation"
+        "label": "Graduated"
       },
       {
         "id": "s3",
@@ -26,7 +26,7 @@
     ]
   },
   "about": {
-    "bio1": "I am a game developer pursuing a Bachelor's degree in Digital Game Design at Bahcesehir University (Expected Graduation: July 2026), with hands-on experience in multiplayer game development using Photon PUN.",
+    "bio1": "I am a game developer with a Bachelor's degree in Digital Game Design from Bahcesehir University (2026), currently working as a QA Tester at Motion Blur, with hands-on experience in multiplayer game development using Photon PUN.",
     "bio2": "Proficient in C#, C++, and algorithm design, specialized in developing engaging combat and puzzle mechanics using scalable and maintainable Object-Oriented Programming (OOP) architectures. My experience at BAU Code Nexus also includes leadership in technical community building and hackathon organization.",
     "aboutImg": null,
     "education": [
@@ -46,7 +46,11 @@
         "company": "Motion Blur",
         "dateFrom": "Jul 2026",
         "dateTo": "Present",
-        "bullets": []
+        "bullets": [
+          "Testing \"Black State\" (Unreal Engine 5) across gameplay, UI and performance",
+          "Reporting bugs with clear reproduction steps, severity and supporting evidence",
+          "Running regression tests on new builds and verifying fixes with the development team"
+        ]
       },
       {
         "id": "x1",
@@ -55,9 +59,9 @@
         "dateFrom": "Apr 2025",
         "dateTo": "Jul 2026",
         "bullets": [
-          "Developing a multiplayer Co-Op puzzle adventure game \"Lost In Your Eyes\" (Release: Jun 2026)",
-          "Building Photon PUN-based multiplayer mechanics, combat and puzzle systems",
-          "GitHub repository management and technical oversight",
+          "Developed the multiplayer Co-Op puzzle adventure game \"Lost In Your Eyes\"",
+          "Built Photon PUN-based multiplayer mechanics, combat and puzzle systems",
+          "Managed the GitHub repository and provided technical oversight",
           "İTÜ Seed Startup"
         ]
       },
@@ -66,10 +70,10 @@
         "role": "Vice President",
         "company": "BAU Code Nexus",
         "dateFrom": "Oct 2025",
-        "dateTo": "Present",
+        "dateTo": "Jul 2026",
         "bullets": [
-          "Co-founded the club; currently on the executive board",
-          "Organising workshops and hackathons; managing external partnerships"
+          "Co-founded the club and served on the executive board",
+          "Organised workshops and hackathons; managed external partnerships"
         ]
       },
       {
@@ -142,42 +146,42 @@
     ],
     "autoGames": [
       {
-        "id": "itch_ycdlf7z",
+        "id": "itch_xvmzduu",
         "title": "Unlock The Past",
         "thumb": "https://img.itch.zone/aW1nLzIwMjUwMTEzLmpwZw==/315x250%23c/XSxARs.jpg",
         "link": "https://4hmethan.itch.io/unlock-the-past",
         "genre": "Puzzle"
       },
       {
-        "id": "itch_8gbxt2e",
+        "id": "itch_02bf3rf",
         "title": "JOURNAL OF THE SCIENTIST",
         "thumb": "https://img.itch.zone/aW1nLzE1ODUyMzY2LnBuZw==/315x250%23c/5k2KFR.png",
         "link": "https://4hmethan.itch.io/journey-of-the-scientist",
         "genre": "Action"
       },
       {
-        "id": "itch_g9unpah",
+        "id": "itch_sq45fyg",
         "title": "MindQuake",
         "thumb": "https://img.itch.zone/aW1nLzE1MDA1OTk5LnBuZw==/315x250%23c/jP9q2E.png",
         "link": "https://onurtercan.itch.io/mindquake",
         "genre": ""
       },
       {
-        "id": "itch_96kclwe",
+        "id": "itch_kph8k8j",
         "title": "Karıncayiyen - Cave Mash",
         "thumb": "",
         "link": "https://4hmethan.itch.io/cave-mash",
         "genre": "Action"
       },
       {
-        "id": "itch_l6x844a",
+        "id": "itch_h2gymbf",
         "title": "Longing",
         "thumb": "https://img.itch.zone/aW1nLzEyMTAwODgwLmpwZw==/315x250%23c/W5XOro.jpg",
         "link": "https://seymojet.itch.io/longing",
         "genre": "Platformer"
       },
       {
-        "id": "itch_nym3062",
+        "id": "itch_p9o0ctb",
         "title": "Voyage",
         "thumb": "https://img.itch.zone/aW1nLzEwNjI1ODg4LnBuZw==/315x250%23cb/nWZlyj.png",
         "link": "https://seymojet.itch.io/voyage",
