@@ -116,6 +116,13 @@
   "portfolio": {
     "manualGames": [
       {
+        "id": "_steam_blackstate",
+        "title": "Black State",
+        "genre": "Action-Adventure · QA",
+        "link": "https://store.steampowered.com/app/3051160/Black_State/",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3051160/header.jpg"
+      },
+      {
         "id": "_zvlwfzv",
         "title": "Lost In Your Eyes",
         "genre": "Co-Op Puzzle",
