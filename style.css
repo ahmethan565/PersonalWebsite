@@ -53,7 +53,9 @@ img { max-width: 100%; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--ink); color: var(--paper); }
 .site-header .wrap { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.brand { text-decoration: none; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+.brand { position: relative; text-decoration: none; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
+.brand::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: right; transition: transform .25s var(--ease); }
+.brand:hover::after, .brand:focus-visible::after { transform: scaleX(1); }
 .nav { display: flex; align-items: center; gap: 32px; font-size: 14px; }
 .nav a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; transition: border-color .25s ease; }
 .nav a:hover { border-color: currentColor; }
@@ -135,6 +137,16 @@ img { max-width: 100%; }
 .card-body { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 18px; }
 .card-title { font-size: 19px; font-weight: 600; }
 .card-desc { font-size: 14px; color: var(--ink-3); }
+
+.view-all { align-self: center; margin-top: 8px; font-size: 16px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; transition: color .3s ease, text-decoration-color .3s ease; }
+.view-all:hover, .view-all:focus-visible { text-decoration-color: var(--accent); }
+
+/* Work page */
+.page-head { padding: 80px 0 64px; display: flex; flex-direction: column; gap: 20px; }
+.page-head h1 { margin: 0; font-size: clamp(40px, 5vw, 68px); font-weight: 600; line-height: 1.02; letter-spacing: -0.045em; }
+.back { text-decoration: none; }
+.back:hover { color: var(--ink); }
+.nav a[aria-current="page"] { border-color: currentColor; }
 
 /* Footer */
 .site-footer { position: relative; background: var(--ink); color: var(--paper); }
