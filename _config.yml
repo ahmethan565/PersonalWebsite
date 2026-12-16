@@ -1,0 +1,9 @@
+# GitHub Pages: keep local editor/build tooling off the public site
+exclude:
+  - editor.html
+  - site-config.js
+  - site-data.json
+  - server.js
+  - build.js
+  - package.json
+  - README.md

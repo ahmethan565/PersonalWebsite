@@ -164,7 +164,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t);display:
         <div class="fsec-title"><i class="fa-solid fa-image"></i> Hero Photo</div>
         <div class="img-upload-wrap">
           <div class="img-preview-btn" onclick="document.getElementById('heroFileIn').click()">
-            <img id="hero-preview" src="images/IMG_0768.jpg" alt="hero">
+            <img id="hero-preview" src="images/hero-custom.jpg" alt="hero">
             <div class="img-overlay"><i class="fa-solid fa-camera"></i><span>Change</span></div>
           </div>
           <div class="img-upload-info">
@@ -203,7 +203,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t);display:
         <div class="fsec-title"><i class="fa-solid fa-image"></i> About Photo</div>
         <div class="img-upload-wrap">
           <div class="img-preview-btn" onclick="document.getElementById('aboutFileIn').click()">
-            <img id="about-preview" src="images/IMG_6899.png" alt="about">
+            <img id="about-preview" src="images/about-custom.jpg" alt="about">
             <div class="img-overlay"><i class="fa-solid fa-camera"></i><span>Change</span></div>
           </div>
           <div class="img-upload-info">
@@ -326,9 +326,9 @@ async function compress(file,max=700,q=.72){
   });
 }
 g('heroFileIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;const b=await compress(f);S.hero.heroImg=b;g('hero-preview').src=b;};
-g('heroImgReset').onclick=()=>{S.hero.heroImg=null;g('hero-preview').src='images/IMG_0768.jpg';};
+g('heroImgReset').onclick=()=>{S.hero.heroImg=null;g('hero-preview').src='images/hero-custom.jpg';};
 g('aboutFileIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;const b=await compress(f);S.about.aboutImg=b;g('about-preview').src=b;};
-g('aboutImgReset').onclick=()=>{S.about.aboutImg=null;g('about-preview').src='images/IMG_6899.png';};
+g('aboutImgReset').onclick=()=>{S.about.aboutImg=null;g('about-preview').src='images/about-custom.jpg';};
 
 /* ── Char counters ── */
 function cc(inId,ccId){const i=g(inId),c=g(ccId);if(!i||!c)return;const u=()=>c.textContent=i.value.length+' chars';i.addEventListener('input',u);u();}
